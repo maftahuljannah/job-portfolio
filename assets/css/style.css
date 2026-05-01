@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+/* ============== banner ================= */
+#banner{
+    margin-top: 80px;
+}
+#banner .container{
+    height: 80vh;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 50px;
+  height: 50px;
+  top: 50%;
+  transform: translateY(-40%);
+  background: rgba(0,0,0,0.3);
+  border-radius: 50%;
+  cursor: pointer;
+}
+/* ================ about ============== */
+#about img{
+    width: 550px;
+    height: 290px;
+}
+/* ============ mission ================ */
+#mission{
+    margin-top: 80px;
+}
+/* ============== services ==================== */
+#service{
+   margin-top: 80px;  
+}
+#service .card i{
+    font-size: 40px;
+    margin-top: 15px;
+    color: #40407a;
+    display: block;
+}
+#service .card-body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+#service .card-body .btn{
+    margin-top: auto;
+}
+#service .card-title{
+    margin-top: 15px;
+}
+#service .card{
+    transition: 0.3s;
+}
+#service .card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+/* =============== footer ====================== */
+footer{
+    margin-top: 80px;
+     background: #212529;
+}
