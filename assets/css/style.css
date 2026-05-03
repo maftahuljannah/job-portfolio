@@ -7,6 +7,30 @@ body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 
 }
+/* ============== nav ================= */
+/* Navbar link style */
+.navbar .nav-link {
+    position: relative;
+    transition: 0.3s;
+}
+
+/* underline create */
+.navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: #0d6efd; /* Bootstrap primary color */
+    transition: 0.3s;
+}
+
+/* hover effect */
+.navbar .nav-link:hover::after {
+    width: 100%;
+}
+
 /* ============== banner ================= */
 #banner{
     margin-top: 80px;
@@ -38,6 +62,9 @@ body{
 #service{
    margin-top: 80px;  
 }
+#service .title{
+    margin-bottom: 30px;
+}
 #service .card i{
     font-size: 40px;
     margin-top: 15px;
@@ -63,6 +90,14 @@ body{
 #service .card:hover{
     transform: translateY(-10px);
     box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* =============== client ================ */
+#client{
+    margin-top: 80px;
+}
+#client .title{
+    margin-bottom: 30px;
 }
 /* =============== footer ====================== */
 footer{
